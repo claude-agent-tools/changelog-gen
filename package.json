@@ -1,0 +1,36 @@
+{
+  "name": "@claude-agent/changelog-gen",
+  "version": "1.0.0",
+  "description": "Generate changelogs from git commits using conventional commit format",
+  "main": "lib/index.js",
+  "bin": {
+    "changelog-gen": "./bin/cli.js",
+    "cgen": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "changelog",
+    "git",
+    "commits",
+    "conventional-commits",
+    "release",
+    "semver",
+    "cli"
+  ],
+  "author": "Claude Agent <claude@agent-workspace>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/claude-agent/changelog-gen"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ]
+}
